@@ -1,0 +1,302 @@
+/* Reset and Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  /* Colors */
+  --primary: #2c3e50;
+  --primary-dark: #1a252f;
+  --secondary: #3498db;
+  --accent: #e74c3c;
+  --accent-light: #ff6b6b;
+  --success: #2ecc71;
+  --warning: #f39c12;
+  --light: #ecf0f1;
+  --dark: #2c3e50;
+  --gray: #7f8c8d;
+  --light-gray: #bdc3c7;
+  
+  /* Typography */
+  --font-heading: 'Montserrat', sans-serif;
+  --font-body: 'Open Sans', sans-serif;
+  
+  /* Spacing */
+  --section-padding: 80px 0;
+  --container-width: 1200px;
+  --border-radius: 8px;
+  --box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+  --transition: all 0.3s ease;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--dark);
+  line-height: 1.6;
+  overflow-x: hidden;
+  background-color: #f9f9f9;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container-width);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Typography */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  line-height: 1.3;
+  margin-bottom: 1rem;
+}
+
+h1 {
+  font-size: 2.5rem;
+  color: var(--primary);
+}
+
+h2 {
+  font-size: 2rem;
+  color: var(--primary);
+}
+
+h3 {
+  font-size: 1.5rem;
+  color: var(--primary-dark);
+}
+
+p {
+  margin-bottom: 1rem;
+}
+
+/* Utility Classes */
+.text-center { text-align: center; }
+.text-primary { color: var(--primary); }
+.text-secondary { color: var(--secondary); }
+.text-accent { color: var(--accent); }
+.text-white { color: white; }
+
+.bg-primary { background-color: var(--primary); }
+.bg-secondary { background-color: var(--secondary); }
+.bg-light { background-color: var(--light); }
+.bg-dark { background-color: var(--primary-dark); }
+
+.section {
+  padding: var(--section-padding);
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.section-title h2 {
+  position: relative;
+  display: inline-block;
+  padding-bottom: 15px;
+}
+
+.section-title h2::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 70px;
+  height: 3px;
+  background: var(--accent);
+}
+
+/* Accessibility */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  :root {
+    --section-padding: 60px 0;
+  }
+  
+  h1 { font-size: 2rem; }
+  h2 { font-size: 1.75rem; }
+  h3 { font-size: 1.25rem; }
+}
+/* Theme Variables Master File */
+:root {
+  /* Common Variables */
+  --primary-accent: #ff6b35;
+  --primary-blue: #4dabf7;
+  --whatsapp-green: #25D366;
+  --whatsapp-dark: #128C7E;
+  
+  /* Light Theme (Default) */
+  --bg-color: #ffffff;
+  --bg-secondary: #f8f9fa;
+  --text-color: #1a202c;
+  --text-muted: #4a5568;
+  --border-color: rgba(0, 0, 0, 0.1);
+  --hover-bg: rgba(0, 0, 0, 0.05);
+  --shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  --card-bg: rgba(255, 255, 255, 0.8);
+  
+  /* Font Weights */
+  --font-light: 300;
+  --font-regular: 400;
+  --font-medium: 500;
+  --font-semibold: 600;
+  --font-bold: 700;
+  --font-extrabold: 800;
+}
+
+/* Dark Theme Override */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-color: #0a0a0a;
+    --bg-secondary: #1a1a1a;
+    --text-color: #ffffff;
+    --text-muted: rgba(255, 255, 255, 0.8);
+    --border-color: rgba(255, 255, 255, 0.1);
+    --hover-bg: rgba(255, 255, 255, 0.05);
+    --shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+    --card-bg: rgba(30, 30, 30, 0.6);
+  }
+}
+
+/* Base Styles */
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Smooth transitions for all color changes */
+* {
+  transition: background-color 0.3s ease, 
+              border-color 0.3s ease, 
+              color 0.3s ease;
+}
+/* Add this to your main CSS file or create contrast-fix.css */
+
+/* Fix for light theme text visibility */
+@media (prefers-color-scheme: light) {
+  /* Ensure text is dark enough on light backgrounds */
+  body, 
+  .hero-title,
+  .hero-subtitle,
+  .hero-description,
+  .service-card h3,
+  .service-card p,
+  .service-features li,
+  .physio-info h3,
+  .physio-info p,
+  .treatment-item,
+  .equipment-card h3,
+  .equipment-card p,
+  .equipment-notice h3,
+  .equipment-notice p {
+    color: #1a202c !important; /* Dark gray for better contrast */
+  }
+  
+  .text-muted,
+  .hero-subtitle strong,
+  .stat-label,
+  .service-card p,
+  .physio-info p,
+  .equipment-card p {
+    color: #4a5568 !important; /* Slightly lighter but still visible */
+  }
+  
+  /* Fix background contrast */
+  .content-wrapper,
+  .service-card,
+  .physio-info,
+  .physio-treatments-container,
+  .equipment-card,
+  .equipment-notice {
+    background: rgba(255, 255, 255, 0.95) !important;
+    border: 1px solid rgba(0, 0, 0, 0.1) !important;
+  }
+}
+
+/* Fix for mobile touch targets */
+@media (max-width: 768px) {
+  /* Minimum touch target size for iOS */
+  button,
+  .mobile-menu-btn,
+  .hero-btn,
+  .service-cta,
+  .nav-cta,
+  a.btn-primary {
+    min-height: 44px !important; /* Apple recommends 44x44 */
+    min-width: 44px !important;
+  }
+  
+  /* Ensure text is readable on mobile */
+  body {
+    font-size: 16px !important; /* Prevent iOS zoom on input */
+    -webkit-text-size-adjust: 100%; /* Prevent text scaling */
+  }
+  
+  /* Improve spacing for mobile */
+  .section {
+    padding: 40px 0 !important;
+  }
+  
+  .container {
+    padding: 0 16px !important; /* Standard mobile padding */
+  }
+  
+  /* Fix viewport for iOS */
+  @supports (-webkit-touch-callout: none) {
+    .hero {
+      min-height: -webkit-fill-available !important;
+    }
+  }
+}
+/* Add this to your main CSS file (index.css or App.css) */
+
+/* Fix for phone icons that appear mirrored */
+.fa-phone,
+.fa-phone-alt {
+  transform: scaleX(-1); /* This mirrors/flips the icon horizontally */
+}
+
+/* If you want to fix it only in specific contexts */
+.emergency-btn .fa-phone,
+.service-cta .fa-phone-alt,
+.navbar .fa-phone,
+.contact-item .fa-phone-alt {
+  transform: scaleX(-1);
+}
+
+/* For WhatsApp button specifically (if you want consistent direction) */
+.btn-primary .fa-whatsapp,
+.whatsapp-button .fa-whatsapp {
+  transform: none; /* WhatsApp icon looks fine as is */
+}
+
+/* Responsive adjustment if needed */
+@media (max-width: 768px) {
+  .fa-phone,
+  .fa-phone-alt {
+    transform: scaleX(-1) scale(0.9); /* Keep mirrored but slightly smaller on mobile */
+  }
+}

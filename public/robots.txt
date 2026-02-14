@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /private/
+
+Sitemap: https://vitalishealthcare.com/sitemap.xml
+Host: https://vitalishealthcare.com
