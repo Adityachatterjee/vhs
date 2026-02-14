@@ -5,20 +5,30 @@ const Hero = () => {
     <section className="hero" id="home" aria-labelledby="hero-heading">
       <div className="container">
         <div className="hero-content">
-          <h1 id="hero-heading" className="hero-title">
-            Professional Home Healthcare Services in Lucknow
-          </h1>
+          {/* Add the VITALIS brand header */}
+          <div className="hero-brand">
+            <h1 className="brand-main">VITALIS HOME HEALTHCARE SERVICES</h1>
+            <p className="brand-hours">24/7s Services Available</p>
+          </div>
+
+          {/* Your existing content - slightly modified */}
+          <div className="hero-description-wrapper">
+            <p className="hero-tagline">
+              Professional Home Healthcare Services in Lucknow
+            </p>
+            
+            <p className="hero-subtitle">
+              VITALIS - Your Trusted Partner for 24/7 Medical Care at Home
+            </p>
+            
+            <p className="hero-description">
+              ICU nursing care, physiotherapy, medical equipment rental, ambulance services, 
+              and doctor home visits. Certified professionals providing compassionate care 
+              at your doorstep in Lucknow.
+            </p>
+          </div>
           
-          <p className="hero-subtitle">
-            VITALIS - Your Trusted Partner for 24/7 Medical Care at Home
-          </p>
-          
-          <p className="hero-description">
-            ICU nursing care, physiotherapy, medical equipment rental, ambulance services, 
-            and doctor home visits. Certified professionals providing compassionate care 
-            at your doorstep in Lucknow.
-          </p>
-          
+          {/* Your existing stats - keep as is */}
           <div className="hero-stats">
             <div className="stat-item">
               <span className="stat-number">500+</span>
@@ -29,15 +39,13 @@ const Hero = () => {
               <span className="stat-label">Service Hours</span>
             </div>
             <div className="stat-item">
-              <span className="stat-number">50+</span>
+              <span className="stat-number">100+</span>
               <span className="stat-label">Trained Staff</span>
             </div>
-            <div className="stat-item">
-              <span className="stat-number">100%</span>
-              <span className="stat-label">Satisfaction</span>
-            </div>
+            
           </div>
           
+          {/* Your existing buttons */}
           <div className="hero-buttons">
             <a 
               href="https://wa.me/918009979128?text=Hi%20VITALIS%2C%20I%20need%20home%20healthcare%20services%20in%20Lucknow"
@@ -57,6 +65,7 @@ const Hero = () => {
             </a>
           </div>
           
+          {/* Your existing features */}
           <div className="hero-features">
             <div className="feature">
               <i className="fas fa-shield-alt" aria-hidden="true"></i>

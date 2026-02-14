@@ -37,14 +37,6 @@ const CombinedMedical = () => {
     'Post THR (Total Hip Replacement)'
   ];
 
-  const additionalServices = [
-    'ICU Nursing Staff',
-    'Baby & Elder Care', 
-    'Home Physiotherapy',
-    'Equipment Rental',
-    'Ambulance Service'
-  ];
-
   return (
     <section className="combined-medical-section" id="doctor">
       <div className="container">
@@ -84,10 +76,6 @@ const CombinedMedical = () => {
               <ul className="experience-list">
                 <li>
                   <strong>Emergency Medical Officer</strong>
-                  <p>Avadh Hospital, Lucknow</p>
-                </li>
-                <li>
-                  <strong>Emergency Medical Officer</strong>
                   <p>Autar Hospital, Lucknow</p>
                 </li>
                 <li>
@@ -97,16 +85,6 @@ const CombinedMedical = () => {
               </ul>
             </div>
 
-            {/* Address Section */}
-            <div className="section-block">
-              <h3 className="section-title">
-                <i className="fas fa-map-marker-alt"></i>
-                Clinic Address
-              </h3>
-              <p className="address-text">
-                361/13, Kare Wali Gali, Saadatganj, Lucknow
-              </p>
-            </div>
 
             {/* Contact Section */}
             <div className="section-block">
@@ -173,32 +151,8 @@ const CombinedMedical = () => {
               </div>
             </div>
 
-            {/* Clinic Information */}
-            <div className="section-block">
-              <h3 className="section-title">
-                <i className="fas fa-clinic-medical"></i>
-                Clinic Information
-              </h3>
-              <div className="clinic-info">
-                <strong>Dr. Shankara's Physio Rehabilitation Clinic</strong>
-                <p>24/7 Home Physiotherapy Services in Lucknow</p>
-              </div>
-            </div>
 
-            {/* Additional Services */}
-            <div className="section-block">
-              <h3 className="section-title">
-                <i className="fas fa-concierge-bell"></i>
-                Additional Services
-              </h3>
-              <ul className="experience-list">
-                {additionalServices.map((service, index) => (
-                  <li key={index}>
-                    <strong>{service}</strong>
-                  </li>
-                ))}
-              </ul>
-            </div>
+            
 
             {/* Service Area */}
             <div className="section-block">

@@ -20,12 +20,12 @@ const Contact = () => {
     e.preventDefault();
     
     // Construct WhatsApp message
-    const whatsappMessage = `New Inquiry from VITALIS Website:%0A%0A
-Name: ${formData.name}%0A
-Phone: ${formData.phone}%0A
-Email: ${formData.email}%0A
-Service Needed: ${formData.service}%0A
-Message: ${formData.message}%0A%0A
+    const whatsappMessage = `New Inquiry from VITALIS Website:
+Name: ${formData.name}
+Phone: ${formData.phone}
+Email: ${formData.email}
+Service Needed: ${formData.service}
+Message: ${formData.message}
 Location: Lucknow`;
     
     // Open WhatsApp with pre-filled message
@@ -80,12 +80,6 @@ Location: Lucknow`;
                   <a href="tel:+918009979128" style={{ color: 'var(--primary)', textDecoration: 'none' }}>
                     <i className="fas fa-phone" style={{ marginRight: '0.5rem' }}></i>
                     +91 8009979128 (24/7)
-                  </a>
-                </p>
-                <p>
-                  <a href="tel:+917860287024" style={{ color: 'var(--primary)', textDecoration: 'none' }}>
-                    <i className="fas fa-phone" style={{ marginRight: '0.5rem' }}></i>
-                    +91 7860287024 (Physiotherapy)
                   </a>
                 </p>
               </div>

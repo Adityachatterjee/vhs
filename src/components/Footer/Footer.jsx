@@ -15,7 +15,7 @@ const Footer = () => {
               </div>
             </div>
             <p style={{ marginTop: '1rem', color: 'var(--light-gray)' }}>
-              Providing quality healthcare at your doorstep in Lucknow since 2023.
+              Providing quality healthcare at your doorstep in Lucknow since 2026.
             </p>
           </div>
 
@@ -42,12 +42,7 @@ const Footer = () => {
                 +91 8009979128
               </a>
             </p>
-            <p>
-              <i className="fas fa-phone-alt"></i>
-              <a href="tel:+917860287024" style={{ color: 'var(--light-gray)', textDecoration: 'none' }}>
-                +91 7860287024 (Physio)
-              </a>
-            </p>
+
             <p>
               <i className="fas fa-clock"></i>
               24/7 Emergency Services
