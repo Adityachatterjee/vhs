@@ -1,5 +1,6 @@
 import { useEffect } from 'react';
 import { HelmetProvider } from 'react-helmet-async';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import './App.css';
 import CombinedMedical from './components/CombinedMedical/CombinedMedical';
 import Contact from './components/Contact/Contact';
@@ -54,6 +55,7 @@ function App() {
         <WhatsAppButton />
       </div>
       <Footer/>
+      <SpeedInsights />
     </HelmetProvider>
   );
 }
